@@ -1,0 +1,24 @@
+# Example augmentation sweep settings.
+split: Split1
+normalization: trial_ema
+optimizer: AdamW
+batch_size: 64
+max_epochs: 500
+patience: 100
+min_epochs: 1
+record_train_loss_eval: false
+augmentations:
+  - none
+  - GaussianNoise
+  - ChannelsDropout
+  - ChannelsShuffle
+  - ChannelsReref
+  - SmoothTimeMask
+  - FrequencyShift
+  - FTSurrogate
+  - BandstopFilter
+  - TimeReverse
+  - SignFlip
+  - SegmentationReconstruction
+  - MaskEncoding
+

@@ -1,0 +1,19 @@
+# Reference training configuration.
+protocol: split
+model: FBLightConvNet18band
+split: Split1
+max_epochs: 500
+patience: 100
+min_epochs: 1
+val_ratio: 0.10
+batch_size: 32
+optimizer: Adam
+lr: 0.001
+weight_decay: 0.0001
+normalization: train_zscore
+augmentation: none
+seed: 42
+seed_task_stride: 4
+plot_curves: true
+save_checkpoints: true
+append_existing: false

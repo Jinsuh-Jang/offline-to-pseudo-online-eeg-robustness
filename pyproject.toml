@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "offline-to-pseudo-online-eeg-robustness"
+version = "0.1.0"
+description = "Braindecode-based pipeline for offline-to-pseudo-online EEG mental task robustness evaluation."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "numpy",
+    "scipy",
+    "pandas",
+    "matplotlib",
+    "pyyaml",
+    "scikit-learn",
+    "torch",
+    "braindecode",
+    "skorch",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
